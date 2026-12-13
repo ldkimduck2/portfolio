@@ -144,10 +144,6 @@ Round Corner와 Bend 핸들도 따로 있어서 모서리를 둥글게 하거나
 
 그래서 **현재 Transform 모드에 따라 같은 두 개의 단축키가 Position / Rotation / Scale Grid Size를 자동으로 Increment / Decrement하도록 하는 에디터 플러그인**을 만들었습니다.
 
-이 플러그인의 시작점은 단순했습니다.
-
-**“Scale Grid Size도 Position, Rotation처럼 바로 올리고 내릴 수 있으면 좋겠다.”**
-
 ---
 
 ### 기본 동작
